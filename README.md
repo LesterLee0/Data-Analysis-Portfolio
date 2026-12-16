@@ -1,7 +1,7 @@
 # Lester Lee - Data & Analytics Portfolio
 
 ## About
-Hi, I'm Lester! I'm a Statistics & Data Science student at UCLA. I've worked across R, SQL, Excel, and Tableau, from building regression models on NBA game stats to analyzing 40K+ pizza transactions and telling data-driven stories about museum diversity.
+Hi, I'm Lester! I'm a UCLA Statistics & Data Science graduate. I've worked across R, SQL, Excel, and Tableau, from building regression models on NBA game stats to analyzing 40K+ pizza transactions and telling data-driven stories about museum diversity.
 
 I'm actively seeking entry-level Data Analyst / Business Analyst roles. This portfolio shows the projects and tools I've worked with.
 
@@ -83,9 +83,9 @@ I'm actively seeking entry-level Data Analyst / Business Analyst roles. This por
 **Description:** Built and queried a MySQL relational database of pizza sales data. Wrote SQL queries to calculate core business KPIs (total revenue, AOV, order volume) and surface product and category insights. Created an interactive Tableau dashboard to visualize daily/weekly trends and top-performing pizzas.
 
 **Key Findings:**
+- Orders peak from 12 to 1 PM and 4 to 7 PM, pointing to extra staff at those hours
+- Large pizzas drive 45.8% of sales, so promotions should focus on Large sizes
 - Revenue breakdown by category: Classic, Supreme, Veggie, Chicken
-- Top 5 pizzas by revenue and quantity identified
-- Peak ordering hours and days quantified to inform staffing
 
 **Skills:** MySQL, SQL JOINs, GROUP BY, Window Functions, Subqueries, Tableau, Data Visualization
 
@@ -112,14 +112,12 @@ I'm actively seeking entry-level Data Analyst / Business Analyst roles. This por
 ## Internship Experience
 
 **Business Marketing Intern** — LA Tech Rising · Los Angeles, CA *(Aug 2025 – Nov 2025)*
-- Analyzed 5+ small businesses using Excel to identify consumer behavior and profitability trends
-- Delivered data-backed marketing strategies that guided teams toward target audiences
-- Produced structured reports and strategy briefs from raw business data
+- Guided teams in researching target audiences and presented the TikTok pitch with a peer cohort to industry mentors and a Summer Fridays marketing professional
+- Analyzed market trend data on TikTok usage to identify live shopping as a high-growth sales channel, recommending that Summer Fridays sell on TikTok Live
 
 **Data Entry & Accounting Intern** — Tenants' Law Firm · Los Angeles, CA *(May 2025 – Jul 2025)*
-- Automated transaction reconciliation in QuickBooks, reducing manual data entry errors by 30%
-- Built dynamic Excel financial trackers that improved forecasting accuracy by 5%
-- Resolved outlier discrepancies to strengthen audit readiness
+- Automated transaction entry and reconciliation in QuickBooks, reducing manual errors by 30% and speeding up month-end close
+- Reconciled outlier transactions in Excel to resolve discrepancies and strengthen audit readiness
 
 **Sales Performance Analyst Intern** — Shabuya · Alhambra, CA *(May 2024 – Sep 2024)*
 - Analyzed reservation patterns and sales data to optimize staffing — cut negative feedback by 10%
@@ -130,13 +128,12 @@ I'm actively seeking entry-level Data Analyst / Business Analyst roles. This por
 
 ## Education
 
-**University of California, Los Angeles** — B.S. Statistics and Data Science *(Expected June 2026)*
+**University of California, Los Angeles** — B.S. Statistics and Data Science *(Sep 2024 – Jun 2026)*
 - GPA: 3.5 / 4.0
 - Relevant Coursework: Statistical Programming in R, Probability, Data Collection & Analysis, Optimization Methods
 
 **Pasadena City College** — A.S. Engineering & Technology · A.S. Mathematics *(Jun 2021 – Jun 2024)*
 - GPA: 3.5 / 4.0
-- Relevant Coursework: Statistical Reasoning, Economics, Accounting
 
 ---
 
