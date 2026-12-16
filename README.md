@@ -99,7 +99,7 @@ I'm actively seeking entry-level Data Analyst / Business Analyst roles in the Lo
 
 **Code:** [scene-changers](https://github.com/LesterLee0/scene-changers)
 
-**Goal:** Use data to tell the story of artist diversity (or the lack of it) across U.S. museum collections.
+**Goal:** Use data to tell the story of artist diversity across U.S. museum collections.
 
 **Description:** Served as Content Developer for a collaborative data storytelling project. Analyzed museum collection data using Excel, created geographic maps in Tableau to show the distribution of artist diversity across institutions, and wrote the narrative analysis connecting the data to real-world equity issues in the art world.
 
