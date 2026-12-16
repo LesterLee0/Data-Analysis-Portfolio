@@ -1,9 +1,9 @@
 # Lester Lee - Data & Analytics Portfolio
 
 ## About
-Hi, I'm Lester! I'm a Statistics & Data Science student at UCLA with hands-on experience turning raw data into clear, actionable insights. I've worked across R, SQL, Excel, and Tableau — from building regression models on NBA game stats to analyzing 40K+ pizza transactions and telling data-driven stories about museum diversity.
+Hi, I'm Lester! I'm a Statistics & Data Science student at UCLA. I've worked across R, SQL, Excel, and Tableau, from building regression models on NBA game stats to analyzing 40K+ pizza transactions and telling data-driven stories about museum diversity.
 
-I'm actively seeking entry-level Data Analyst / Business Analyst roles in the Los Angeles area. This portfolio showcases the projects and tools I've worked with.
+I'm actively seeking entry-level Data Analyst / Business Analyst roles. This portfolio shows the projects and tools I've worked with.
 
 📄 [View My Resume](./Lester_Lee_Resume.pdf) &nbsp;|&nbsp; 📧 leelester0716@gmail.com &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/lester-lee1)
 
@@ -11,7 +11,6 @@ I'm actively seeking entry-level Data Analyst / Business Analyst roles in the Lo
 
 ## Table of Contents
 - [Portfolio Projects](#portfolio-projects)
-  - [Python + SQL](#python--sql)
   - [R](#r)
   - [SQL + Tableau](#sql--tableau)
   - [Tableau + Excel](#tableau--excel)
@@ -23,29 +22,30 @@ I'm actively seeking entry-level Data Analyst / Business Analyst roles in the Lo
 
 ## Portfolio Projects
 
-### Python + SQL
+### MySQL + Python + Tableau
 
-**E-commerce Customer Retention & Revenue Analysis**
+**Credit Card Customer Churn Analysis**
 
-**Code & full write-up:** [ecommerce-retention-analysis](./ecommerce-retention-analysis)
+**Code:** [Credit-Card-Analysis](https://github.com/LesterLee0/Credit-Card-Analysis)
 
-**Notebook:** [📓 retention_analysis.ipynb](./ecommerce-retention-analysis/notebooks/retention_analysis.ipynb)
+**Dashboard:** [📊 View Interactive Dashboard (Tableau Public)](https://public.tableau.com/app/profile/lester.lee5593/viz/Book1_17930514740080/Dashboard1?publish=yes)
 
-**Goal:** Analyze 1.07M real transactions from a UK online retailer to find out where revenue comes from, how well new customers are retained, and which segments deserve marketing spend.
+**Goal:** Identify which credit card customers are likely to cancel, and determine which segment the bank should target first with a retention campaign.
 
-**Description:** Built a reproducible cleaning pipeline in pandas (deduplication, netting cancelled orders against their original purchases, removing fees/adjustments), then ran cohort retention analysis, RFM customer segmentation, and revenue trend analysis. Every analysis is also reproduced in pure SQL with DuckDB. Deliverables include an executed Jupyter notebook, publication-quality charts, and concrete business recommendations.
+**Description:** Analyzed 10,127 bank customers from a public Kaggle dataset. Cleaned the data in Python (pandas), loaded it into MySQL, and wrote queries segmenting churn by card tier, transaction volume, and product count. Built a three-panel Tableau dashboard to present the findings.
 
 **Key Findings:**
-- Repeat buyers drive 96.7% of customer revenue — retention, not acquisition, is the lever
-- 25% of customers ("Champions" RFM segment) generate 70% of revenue (£11.6M)
-- Only ~21% of new customers return in month 1, but surviving cohorts stay active for 2 years
-- November revenue peaks at ~£1.4M, 2.5–3x the spring trough (wholesale Christmas stocking)
+- Customers with 20 or fewer transactions churned at 68%, versus 1% for those above 80
+- Low usage combined with holding only 1-2 products reached 87% churn
+- Recommended targeting the 3,512-customer low-usage segment with more saveable customers, rather than the 535-customer group with the highest rate
+- Flagged that the Platinum tier churn figure rested on only 20 customers, and excluded it from the dashboard
 
-**Skills:** Python, pandas, Data Cleaning, Cohort Analysis, RFM Segmentation, SQL (CTEs, Window Functions), Data Visualization, Business Recommendations
+**Skills:** SQL Aggregation, CASE Statements, Data Cleaning, Customer Segmentation, Dashboard Design
 
-**Technology:** Python, pandas, matplotlib, DuckDB, Jupyter
+**Technology:** MySQL, Python (pandas), Tableau Public
 
 ---
+
 
 ### R
 
@@ -99,7 +99,7 @@ I'm actively seeking entry-level Data Analyst / Business Analyst roles in the Lo
 
 **Code:** [scene-changers](https://github.com/LesterLee0/scene-changers)
 
-**Goal:** Use data to tell the story of artist diversity across U.S. museum collections.
+**Goal:** Use data to tell the story of artist diversity (or the lack of it) across U.S. museum collections.
 
 **Description:** Served as Content Developer for a collaborative data storytelling project. Analyzed museum collection data using Excel, created geographic maps in Tableau to show the distribution of artist diversity across institutions, and wrote the narrative analysis connecting the data to real-world equity issues in the art world.
 
@@ -143,5 +143,5 @@ I'm actively seeking entry-level Data Analyst / Business Analyst roles in the Lo
 ## Contact
 
 - 📧 Email: leelester0716@gmail.com
-- 🔗 LinkedIn: [linkedin.com/in/lesterlee](https://www.linkedin.com/in/lester-lee1)
+- 🔗 LinkedIn: [linkedin.com/in/lester-lee1](https://www.linkedin.com/in/lester-lee1)
 - 🐙 GitHub: [github.com/LesterLee0](https://github.com/LesterLee0)
